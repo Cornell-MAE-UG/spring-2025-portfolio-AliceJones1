@@ -21,7 +21,7 @@ performance requirements.
 
 
 ### Design Requirements  
-
+<br>
 | Requirement | Specification |
 |---|---:|
 | Rated torque | 600 in-lbf |
