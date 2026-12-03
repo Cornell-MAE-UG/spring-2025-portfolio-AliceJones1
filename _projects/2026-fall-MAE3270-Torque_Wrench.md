@@ -17,9 +17,10 @@ The project involved analytical modelling, finite
 element analysis, material selection and geometry 
 optimisation to develop a lightweight, economical 
 design that satisfies the specified mechanical 
-performance requirements.
+performance requirements.  
 
-### Design Requirements
+
+### Design Requirements  
 
 | Requirement | Specification |
 |---|---:|
