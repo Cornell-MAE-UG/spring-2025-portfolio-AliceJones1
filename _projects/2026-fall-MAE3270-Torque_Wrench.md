@@ -42,8 +42,7 @@ machinability, recyclability and corrosion resistance.
 
 ## 02. Baseline Design Assessment
 
-The supplied baseline design consisted of a uniform 
-rectangular handle manufactured from M42 steel.
+We were provided with a baseline CAD file to set up and verify our hand calculations and ANSYS results.
 
 ### 2.1 Baseline Geometry
 
