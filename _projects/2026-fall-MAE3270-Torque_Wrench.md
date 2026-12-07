@@ -58,8 +58,9 @@ Both values agree with the outputs given in Part 2 of LastHW_F26.pdf
 
 
 
-# 2. Results from FEM calculation of base design. From the FEM find the maximum normal
-stress (anywhere) and deflection of the load point.
+2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
+
+
 
 ## 5.1.2 Questions
 1. How do the FEM and hand calculated maximum normal stresses compare? If they
