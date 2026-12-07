@@ -47,6 +47,15 @@ MATLAB Implementation
     material_cost = cost*weight
 ```
 
+```text
+    Load_point_deflection = 0.4214
+    Max_normal_stress = 3.55556e4
+```
+
+Deflection of the load point = 0.4214 inches
+Maximum normal stress = 3556 psi = 35.56 ksi
+
+
 
 # 2. Results from FEM calculation of base design. From the FEM find the maximum normal
 stress (anywhere) and deflection of the load point.
