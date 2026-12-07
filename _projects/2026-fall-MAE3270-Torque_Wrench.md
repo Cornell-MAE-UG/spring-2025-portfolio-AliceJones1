@@ -6,45 +6,45 @@ technologies: Fusion 360, ANSYS, MATLAB, Granta EduPack
 image:
 ---
 
-### 5.1 The Baseline Design
+# 5.1 The Baseline Design
 ## 5.1.1 Results
-# 1. Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point.
-## MATLAB Implementation
+### 1. Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point.
+### MATLAB Implementation
 
 ```matlab
-name = 'M42 Steel';
-M = 600;
-L = 16;
-h = 0.45;
-b = 0.5;
-a = 0.04;
-Fracture_Factor = 1.12;
-E = 32E6;    
-nu = 0.29;      
-su = 370E3;          
-KIC = 15.9E3;             
-sfatigue = 150E3;        
-rho = 0.29;            
-cost = 6;               
-recyclable = 'yes';
-fresh_water_resistance = 'acceptable';
-machinability = 'average';
-F = M/L;
-I = b*h^3/12;
-load_point_deflection = F*L^3/(3*E*I)
-max_normal_stress = M*(h/2)/I
-safety_factor_strength=su/max_normal_stress
-KI = Fracture_Factor * max_normal_stress *sqrt(pi*a)
-safety_factor_crack_growth= KIC/KI
-T_max = M
-T_min = M*-1
-sigma_max = max_normal_stress
-sigma_min = -1*max_normal_stress
-mean_stress = 0.5*(sigma_min+sigma_max)
-aternating_stress = 0.5*(sigma_max-sigma_min)
-safety_factor_fatigue = sfatigue/aternating_stress
-weight = rho * b*h*L
-material_cost = cost*weight
+    name = 'M42 Steel';
+    M = 600;
+    L = 16;
+    h = 0.45;
+    b = 0.5;
+    a = 0.04;
+    Fracture_Factor = 1.12;
+    E = 32E6;    
+    nu = 0.29;      
+    su = 370E3;          
+    KIC = 15.9E3;             
+    sfatigue = 150E3;        
+    rho = 0.29;            
+    cost = 6;               
+    recyclable = 'yes';
+    fresh_water_resistance = 'acceptable';
+    machinability = 'average';
+    F = M/L;
+    I = b*h^3/12;
+    load_point_deflection = F*L^3/(3*E*I)
+    max_normal_stress = M*(h/2)/I
+    safety_factor_strength=su/max_normal_stress
+    KI = Fracture_Factor * max_normal_stress *sqrt(pi*a)
+    safety_factor_crack_growth= KIC/KI
+    T_max = M
+    T_min = M*-1
+    sigma_max = max_normal_stress
+    sigma_min = -1*max_normal_stress
+    mean_stress = 0.5*(sigma_min+sigma_max)
+    aternating_stress = 0.5*(sigma_max-sigma_min)
+    safety_factor_fatigue = sfatigue/aternating_stress
+    weight = rho * b*h*L
+    material_cost = cost*weight
 ```
 
 
