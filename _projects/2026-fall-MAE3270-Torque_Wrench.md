@@ -52,7 +52,7 @@ MATLAB Implementation
     Max_normal_stress = 3.55556e4
 ```
 
-Deflection of the load point = 0.4214 inches
+Deflection of the load point = 0.4214 inches  
 Maximum normal stress = 3556 psi = 35.56 ksi
 
 
