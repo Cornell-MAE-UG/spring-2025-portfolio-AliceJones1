@@ -53,7 +53,8 @@ MATLAB Implementation
 ```
 
 Deflection of the load point = 0.4214 inches  
-Maximum normal stress = 3556 psi = 35.56 ksi
+Maximum normal stress = 3556 psi = 35.56 ksi  
+Both values agree with the outputs given in Part 2 of LastHW_F26.pdf
 
 
 
