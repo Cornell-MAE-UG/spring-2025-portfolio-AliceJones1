@@ -5,6 +5,8 @@ description:
 technologies: MATLAB, Simulink
 image: 
 ---
+
+
 This project was completed as part of MAE 3260 (System Dynamics) at Cornell University. The objective was to investigate the concepts we had looked at in class in context of a chosen system.
 
 We chose to investigate an inverted swinging pendulum.
