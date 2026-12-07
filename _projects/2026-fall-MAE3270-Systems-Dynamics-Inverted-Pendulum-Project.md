@@ -2,13 +2,12 @@
 layout: project
 title: Inverted Pendulum Balancer
 description: 
-technologies: 
+technologies: MATLAB, Simulink
 image: 
 ---
+This project was completed as part of MAE 3260 (System Dynamics) at Cornell University. The objective was to investigate the concepts we had looked at in class in context of a chosen system.
 
-This project was completed as part of MAE 3270 at Cornell University. The objective was to design and optimise a horizontally indicating torque wrench rated to 600 in-lbf.
-
-The project involved analytical calculations, material selection, CAD modelling and finite element analysis to evaluate the structural performance of the final design.
+We chose to investigate an inverted swinging pendulum.
 
 ## Technical Report
 
