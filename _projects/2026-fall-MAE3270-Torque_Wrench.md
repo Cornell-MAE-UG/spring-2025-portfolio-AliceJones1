@@ -6,10 +6,10 @@ technologies: Fusion 360, ANSYS, MATLAB, Granta EduPack
 image:
 ---
 
-# 5.1 The Baseline Design
-## 5.1.1 Results
-### 1. Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point.
-### MATLAB Implementation
+### 5.1 The Baseline Design
+5.1.1 Results
+1. Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point.
+MATLAB Implementation
 
 ```matlab
     name = 'M42 Steel';
