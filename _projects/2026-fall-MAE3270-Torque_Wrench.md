@@ -59,16 +59,29 @@ Both values agree with the outputs given in Part 2 of LastHW_F26.pdf
 
 
 2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
+
+<figure style="text-align: center;">
+  <img src="{{ '/assets/images/max_stress_torque_wrench.png' | relative_url }}"
+       alt="FEM Baseline Max Normal Stress (ksi)"
+       style="width: 70%; border-radius: 5px;">
+  <figcaption>
+    Figure 1: FEM Baseline Max Normal Stress (ksi).
+  </figcaption>
+</figure>
+
+Maximum Normal Stress (anywhere) was 96156 psi
+
+
 <figure style="text-align: center;">
   <img src="{{ '/assets/images/baseline_deformation_torque_wrench.png' | relative_url }}"
        alt="FEM Baseline Deformation (inches)"
        style="width: 70%; border-radius: 5px;">
   <figcaption>
-    Figure 1: Hydraulic cam phaser.
+    Figure 2: FEM Baseline Deformation (inches).
   </figcaption>
 </figure>
 
-
+Maximum Deformation (anywhere) was 0.4667 inches.
 
 ## 5.1.2 Questions
 1. How do the FEM and hand calculated maximum normal stresses compare? If they
