@@ -11,8 +11,6 @@ This project was completed as part of MAE 3260 (System Dynamics) at Cornell Univ
 
 We chose to investigate an inverted swinging pendulum.
 
-## Technical Report
-
 The full technical report is available below.
 
 <a href="{{ '/assets/MAE3260_FinalGroupWork_report.pdf' | relative_url }}" target="_blank" rel="noopener">
