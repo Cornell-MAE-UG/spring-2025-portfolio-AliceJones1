@@ -17,7 +17,7 @@ The baseline torque wrench design was evaluated analytically using beam bending 
 ##### 5.1.1.1 Hand Calculations
 
 
-A MATLAB script was developed to calculate the structural performance, factors of safety, weight and material cost of the baseline design.
+I developed a MATLAB script to calculate the structural performance, factors of safety, weight and material cost of the baseline design.
 
 
 <details markdown="1">
@@ -82,7 +82,7 @@ Both values agree with the outputs provided in Part 2 of `LastHW_F26.pdf`.
 ##### 5.1.1.2 Finite Element Analysis
 
 
-Finite element analysis (FEA) was performed using ANSYS on the baseline design to evaluate the maximum normal stress and the deformation of the torque wrench.
+Finite element analysis (FEA) was performed using ANSYS on the baseline design to evaluate the maximum normal stress and the deflection of the torque wrench.
 
 
 ###### Maximum Normal Stress
@@ -93,7 +93,7 @@ Finite element analysis (FEA) was performed using ANSYS on the baseline design t
        alt="Baseline FEM normal stress distribution"
        style="width: 100%; border-radius: 5px;">
   <figcaption style="font-size: 0.9em; color: #777; margin-top: 8px;">
-    Figure 1: Normal stress distribution of the baseline design (psi).
+    Figure 1: Maximum Noraml Stress of the baseline design (psi).
   </figcaption>
 </figure>
 
@@ -101,20 +101,20 @@ Finite element analysis (FEA) was performed using ANSYS on the baseline design t
 The maximum normal stress obtained from the finite element model was **96.156 ksi**.
 
 
-###### Total Deformation
+###### Total Deflection
 
 
 <figure style="text-align: center; margin: 25px 0;">
   <img src="{{ '/assets/images/baseline_deformation_torque_wrench.png' | relative_url }}"
-       alt="Baseline FEM total deformation"
+       alt="Baseline FEM total deflection"
        style="width: 100%; border-radius: 5px;">
   <figcaption style="font-size: 0.9em; color: #777; margin-top: 8px;">
-    Figure 2: Total deformation of the baseline design (in).
+    Figure 2: Total deflection of the baseline design (in).
   </figcaption>
 </figure>
 
 
-The total deformation obtained from the finite element model was **0.4667 in**.
+The total deflection obtained from the finite element model was **0.4667 in**.
 
 
 ---
@@ -129,13 +129,10 @@ The total deformation obtained from the finite element model was **0.4667 in**.
 | Deflection | 0.4214 in | 0.4667 in | 10.75% |
 
 
-##### 5.1.2.1
-1. How do the FEM and hand calculated maximum normal stresses compare? If they
-differ significantly, why?
+##### 5.1.2.1 FEM vs Hand Calculations Maximum Normal Stress
 The maximum normal stress of the FEM model is more than 2.5 times higher than the maximum normal stress I calculated by hand. In the FEM model stress concentrations appear near the base of the driver. This difference is due to the fact that the hand calculations ignores the geometry change at this point. If however we probe the stresses, along the path of the handle, I can see a stress value that is much closer to our hand calculations (approximately 35 ksi)
 
-##### 5.1.2.2
-2. How do the FEM and hand calculated displacements compare? If they differ, why?
+##### 5.1.2.2 FEM vs Hand Calculations Displacement
 The maximum displacement of the FEM model and the calculations I did by hand were more similar (0.4667 inches compared to 0.4214 inches) which is an increase of around 10.7%. 
 
 ---
@@ -176,7 +173,7 @@ In my new design I used Low alloy Steel, AISI 4340, Quenched and Tempered. Mater
 </figure>
 To set up my FEM analsysis, I created a displacement for the outer faces of the top section of the driver and set those equal to 0 in. And then I created a force acting on the face at the end of the wrench handle (18 inches from the centre of the driver). To calculate the force required to act at that point, I divided the required torque 600 in-lbf by the effective lever arm (18 inches).
 
-##### 5.1.1.3 Contour Plot of Maximum Normal Stress From FEM
+##### 5.1.1.4 Contour Plot of Maximum Normal Stress From FEM
 <figure style="text-align: center; margin: 25px 0;">
   <img src="{{ '/assets/images/my-design-fem-max-normal-stress.png' | relative_url }}"
        alt="Contour Plot of Maximum Normal Stress from FEM"
@@ -196,10 +193,54 @@ To set up my FEM analsysis, I created a displacement for the outer faces of the 
 </figure>
 
 
-5. Summarize results from FEM calculation showing maximum normal stress (anywhere)
-and load point deflection
-6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion
-resistance of your design.
+##### 5.1.1.5 Summary of FEM Calculations
+
+###### Maximum Normal Stress
+
+
+<figure style="text-align: center; margin: 25px 0;">
+  <img src="{{ '/assets/images/max-normal-stress.png' | relative_url }}"
+       alt="New Design Maximum Normal Stress"
+       style="width: 100%; border-radius: 5px;">
+  <figcaption style="font-size: 0.9em; color: #777; margin-top: 8px;">
+    Figure 7: New Design Maximum Normal Stress (psi).
+  </figcaption>
+</figure>
+
+
+The maximum normal stress obtained from the finite element model was **80.258 ksi**.
+
+
+###### Total Deflection
+
+
+<figure style="text-align: center; margin: 25px 0;">
+  <img src="{{ '/assets/images/total-deflection.png' | relative_url }}"
+       alt="New Design Total Deflection"
+       style="width: 100%; border-radius: 5px;">
+  <figcaption style="font-size: 0.9em; color: #777; margin-top: 8px;">
+    Figure 7: New Design Total Deflection (in).
+  </figcaption>
+</figure>
+
+
+The total deflection obtained from the finite element model was **1.0858 in**.
+
+##### 5.1.1.6 Weight, Cost, Recyclability, Machinability and Corrosion resistance
+
+Taking the volume of my torque wrench from CAD: 2.258 in^3...
+
+| Design Property | Value |
+|:----------|-----------:|
+| Weight | 0.6413 lbs |
+| Cost | $0.57 |
+| Recyclability | Yes |
+| Machinability | Easy |
+| Durability to Freshwater | Acceptable |
+
+As suggested by Professor Zehnder, instead of being too cncerned about stress corrosion cracking, I looked at durability against freshwater which was acceptable for this material. This is due to the fact that stress corrosion cracking may be more of an issue under sustained loading which you would not have in a tool.
+
+
 5
 5.2.2 Reflection
 This design would clearly be just a first step. A lot of other factors would come into the
