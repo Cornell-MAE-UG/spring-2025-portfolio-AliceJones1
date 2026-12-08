@@ -14,7 +14,7 @@ technologies: Fusion 360, ANSYS, MATLAB, Granta EduPack
 The baseline torque wrench design was evaluated analytically using beam bending theory to determine the maximum normal stress and deflection at the load application point.
 
 
-##### MATLAB Implementation
+##### 5.1.1.1 Hand Calculations
 
 
 A MATLAB script was developed to calculate the structural performance, factors of safety, weight and material cost of the baseline design.
@@ -79,13 +79,13 @@ Both values agree with the outputs provided in Part 2 of `LastHW_F26.pdf`.
 ---
 
 
-#### Finite Element Analysis
+##### 5.1.1.1 Finite Element Analysis
 
 
 Finite element analysis (FEA) was performed using ANSYS on the baseline design to evaluate the maximum normal stress and the deformation of the torque wrench.
 
 
-##### 5.1.1.1 Maximum Normal Stress
+###### Maximum Normal Stress
 
 
 <figure style="text-align: center; margin: 25px 0;">
@@ -101,7 +101,7 @@ Finite element analysis (FEA) was performed using ANSYS on the baseline design t
 The maximum normal stress obtained from the finite element model was **96.156 ksi**.
 
 
-##### 5.1.1.2 Total Deformation
+###### Total Deformation
 
 
 <figure style="text-align: center; margin: 25px 0;">
