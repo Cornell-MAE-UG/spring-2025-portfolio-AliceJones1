@@ -3,8 +3,8 @@ layout: project
 title: Torque Wrench Design & Optimisation
 description: Design and structural optimisation of a non-ratcheting, 3/8-inch drive horizontally indicating torque wrench rated for 600 in-lbf.
 technologies: Fusion 360, ANSYS, MATLAB, Granta EduPack
-image:
----
+image: /assets/images/inverted-pendulum.jpeg
+
 
 ### 5.1 The Baseline Design
 
@@ -203,3 +203,5 @@ needed information?
 4. As you consider the above questions, why do you think that lifelong learning is es-
 sential for engineers? How do you envision yourself approaching continuous learning
 throughout your career?
+
+---
