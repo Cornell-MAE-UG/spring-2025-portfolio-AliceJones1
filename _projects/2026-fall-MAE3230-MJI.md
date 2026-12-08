@@ -33,7 +33,7 @@ Please find below our Mechanical Disection Video:
 
 Please find below our Mechanical Disection Video:
 
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+<div style="position: relative; padding-bottom: 56.25%; height: 800; overflow: hidden;">
   <iframe
     src="https://www.youtube.com/embed/9DawpurHXU0&t"
     title="Project Demonstration"
