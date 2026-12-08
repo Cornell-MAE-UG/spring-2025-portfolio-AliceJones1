@@ -17,7 +17,7 @@ The baseline torque wrench design was evaluated analytically using beam bending 
 ##### 5.1.1.1 Hand Calculations
 
 
-I developed a MATLAB script to calculate the structural performance, factors of safety, weight and material cost of the baseline design.
+I created a MATLAB script to calculate the structural performance, factors of safety, weight and material cost of the baseline design.
 
 
 <details markdown="1">
@@ -69,7 +69,7 @@ I developed a MATLAB script to calculate the structural performance, factors of 
 
 | Parameter     |   Calculated Value |
 |:----------    |   -----------------:|
-| Load point deflection     |   0.4214 in |
+| Total deflection     |   0.4214 in |
 | Maximum normal stress     |   35.56 ksi |
 
 
@@ -82,7 +82,7 @@ Both values agree with the outputs provided in Part 2 of `LastHW_F26.pdf`.
 ##### 5.1.1.2 Finite Element Analysis
 
 
-Finite element analysis (FEA) was performed using ANSYS on the baseline design to evaluate the maximum normal stress and the deflection of the torque wrench.
+Finite element analysis (FEA) was performed using ANSYS on the baseline design to evaluate the maximum normal stress and the total deflection of the torque wrench.
 
 
 ###### Maximum Normal Stress
@@ -125,15 +125,15 @@ The total deflection obtained from the finite element model was **0.4667 in**.
 
 | Parameter | Analytical | FEM | Percentage Difference* |
 |:----------|-----------:|----:|-----------------------:|
-| Maximum normal stress | 35.56 ksi | 96.156 ksi | 170.4% |
-| Deflection | 0.4214 in | 0.4667 in | 10.75% |
+| Maximum normal stress | 35.56 ksi | 96.156 ksi | 92.0% |
+| Deflection | 0.4214 in | 0.4667 in | 10.2% |
 
 
 ##### 5.1.2.1 FEM vs Hand Calculations Maximum Normal Stress
 The maximum normal stress of the FEM model is more than 2.5 times higher than the maximum normal stress I calculated by hand. In the FEM model stress concentrations appear near the base of the driver. This difference is due to the fact that the hand calculations ignores the geometry change at this point. If however we probe the stresses, along the path of the handle, I can see a stress value that is much closer to our hand calculations (approximately 35 ksi)
 
 ##### 5.1.2.2 FEM vs Hand Calculations Displacement
-The maximum displacement of the FEM model and the calculations I did by hand were more similar (0.4667 inches compared to 0.4214 inches) which is an increase of around 10.7%. 
+The maximum displacement of the FEM model and the calculations I did by hand were more similar (0.4667 inches compared to 0.4214 inches) which is an increase of around 10.2%. 
 
 ---
 
@@ -158,8 +158,8 @@ In my new design I used Low alloy Steel, AISI 4340, Quenched and Tempered. Mater
 | Young's Modulus | 30.5 Mpsi |
 | Poison's Ratio | 0.32 |
 | Yield Strength | 217 ksi |
-| Fracture Toughness | 71.9 ksi sqrt(in) |
-| Fatigue Strength (10^5 cycles) | 71.9 ksi sqrt(in) |
+| Fracture Toughness | 71.9 ksi √in |
+| Fatigue Strength (10<sup>5</sup> cycles) | 104e3 ksi |
 
 
 ##### 5.2.1.3 FEM Setup
@@ -171,7 +171,7 @@ In my new design I used Low alloy Steel, AISI 4340, Quenched and Tempered. Mater
     Figure 4: New Design ANSYS Setup.
   </figcaption>
 </figure>
-To set up my FEM analsysis, I created a displacement for the outer faces of the top section of the driver and set those equal to 0 in. And then I created a force acting on the face at the end of the wrench handle (18 inches from the centre of the driver). To calculate the force required to act at that point, I divided the required torque 600 in-lbf by the effective lever arm (18 inches).
+To set up my FEM analsysis, I created a displacement for the outer faces of the top section of the driver and set those equal to 0 in (Labeled A on the Diagram). And then I created a force acting on the face at the end of the wrench handle (18 inches from the centre of the driver) (Labeled B on the Diagram). To calculate the force required to act at that point, I divided the required torque 600 in-lbf by the effective lever arm (18 inches).
 
 ##### 5.2.1.4 Contour Plot of Maximum Normal Stress From FEM
 <figure style="text-align: center; margin: 25px 0;">
@@ -210,7 +210,6 @@ To set up my FEM analsysis, I created a displacement for the outer faces of the 
 
 The maximum normal stress obtained from the finite element model was **80.258 ksi**.
 
-
 ###### Total Deflection
 
 
@@ -226,9 +225,19 @@ The maximum normal stress obtained from the finite element model was **80.258 ks
 
 The total deflection obtained from the finite element model was **1.0858 in**.
 
+
+| Parameter | Analytical | FEM | Percentage Difference* |
+|:----------|-----------:|----:|-----------------------:|
+| Maximum normal stress | 66.88 ksi | 80.26 ksi | 18.19% |
+| Deflection | 1.0410 in | 1.0858 in | 4.21% |
+
+Similarly to the baseline analysis, the maximum normal stress of the FEM model is higher than the maximum normal stress I calculated by hand. Again in the FEM model stress concentrations appear near the base of the driver. If however we probe the stresses, along the path of the handle, I can see a stress value that is much closer to our hand calculations (approximately 66 ksi)
+
+The maximum displacement of the FEM model and the calculations I did by hand were similar (1.0410 in compared to 1.0858 in). Both of which pass our requirements of deflection more than 1 inch.
+
 ##### 5.2.1.6 Weight, Cost, Recyclability, Machinability and Corrosion resistance
 
-Taking the volume of my torque wrench from CAD: 2.258 in^3...
+Taking the volume of my torque wrench from CAD: 2.258 in<sup>3</sup>...
 
 | Design Property | Value |
 |:----------|-----------:|
