@@ -3,7 +3,7 @@ layout: project
 title: Inverted Pendulum Balancer
 description: 
 technologies: MATLAB, Simulink
-image: 
+image: /assets/images/inverted-pendulum.jpeg
 ---
 
 
