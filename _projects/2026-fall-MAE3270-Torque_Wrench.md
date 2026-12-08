@@ -25,74 +25,39 @@ A MATLAB script was developed to calculate the structural performance, factors o
 
 
 ```matlab
-%% Baseline Design - Torque Wrench
-
-
-%% Material Selection
-name = 'M42 Steel';
-
-
-%% Design Parameters
-M = 600;                    % Applied moment (in-lbf)
-L = 16;                     % Handle length (in)
-h = 0.45;                   % Handle height (in)
-b = 0.5;                    % Handle thickness (in)
-a = 0.04;                   % Crack length (in)
-Fracture_Factor = 1.12;
-
-
-%% Material Properties
-E = 32E6;                   % Young's modulus (psi)
-nu = 0.29;                  % Poisson's ratio
-su = 370E3;                 % Ultimate tensile strength (psi)
-KIC = 15.9E3;               % Fracture toughness (psi*sqrt(in))
-sfatigue = 150E3;            % Fatigue strength (psi)
-rho = 0.29;                 % Density (lb/in^3)
-cost = 6;                   % Material cost ($/lb)
-
-
-recyclable = 'yes';
-fresh_water_resistance = 'acceptable';
-machinability = 'average';
-
-
-%% Analytical Stress and Deflection
-F = M/L;
-I = b*h^3/12;
-
-
-load_point_deflection = F*L^3/(3*E*I)
-max_normal_stress = M*(h/2)/I
-
-
-%% Strength Analysis
-safety_factor_strength = su/max_normal_stress
-
-
-%% Fracture Mechanics
-KI = Fracture_Factor*max_normal_stress*sqrt(pi*a);
-safety_factor_crack_growth = KIC/KI
-
-
-%% Fatigue Analysis
-T_max = M;
-T_min = -M;
-
-
-sigma_max = max_normal_stress;
-sigma_min = -max_normal_stress;
-
-
-mean_stress = 0.5*(sigma_min + sigma_max);
-alternating_stress = 0.5*(sigma_max - sigma_min);
-
-
-safety_factor_fatigue = sfatigue/alternating_stress
-
-
-%% Weight and Cost
-weight = rho*b*h*L
-material_cost = cost*weight
+        name = 'M42 Steel';
+        M = 600;                    % Applied moment (in-lbf)
+        L = 16;                     % Handle length (in)
+        h = 0.45;                   % Handle height (in)
+        b = 0.5;                    % Handle thickness (in)
+        a = 0.04;                   % Crack length (in)
+        Fracture_Factor = 1.12;
+        E = 32E6;                   % Young's modulus (psi)
+        nu = 0.29;                  % Poisson's ratio
+        su = 370E3;                 % Ultimate tensile strength (psi)
+        KIC = 15.9E3;               % Fracture toughness (psi*sqrt(in))
+        sfatigue = 150E3;            % Fatigue strength (psi)
+        rho = 0.29;                 % Density (lb/in^3)
+        cost = 6;                   % Material cost ($/lb)
+        recyclable = 'yes';
+        fresh_water_resistance = 'acceptable';
+        machinability = 'average';
+        F = M/L;
+        I = b*h^3/12;
+        load_point_deflection = F*L^3/(3*E*I)
+        max_normal_stress = M*(h/2)/I
+        safety_factor_strength = su/max_normal_stress
+        KI = Fracture_Factor*max_normal_stress*sqrt(pi*a);
+        safety_factor_crack_growth = KIC/KI
+        T_max = M;
+        T_min = -M;
+        sigma_max = max_normal_stress;
+        sigma_min = -max_normal_stress;
+        mean_stress = 0.5*(sigma_min + sigma_max);
+        alternating_stress = 0.5*(sigma_max - sigma_min);
+        safety_factor_fatigue = sfatigue/alternating_stress
+        weight = rho*b*h*L
+        material_cost = cost*weight
 ```
 
 
@@ -102,10 +67,10 @@ material_cost = cost*weight
 ##### Analytical Results
 
 
-| Parameter | Calculated Value |
-|:----------|-----------------:|
-| Load point deflection | 0.4214 in |
-| Maximum normal stress | 35.56 ksi |
+| Parameter     |   Calculated Value |
+|:----------    |   -----------------:|
+| Load point deflection     |   0.4214 in |
+| Maximum normal stress     |   35.56 ksi |
 
 
 Both values agree with the outputs provided in Part 2 of `LastHW_F26.pdf`.
