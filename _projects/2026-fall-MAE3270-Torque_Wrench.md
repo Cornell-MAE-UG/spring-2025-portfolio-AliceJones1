@@ -8,7 +8,7 @@ image:
 
 ### 5.1 The Baseline Design
 5.1.1 Results
-1. Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point.
+1.Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point.
 MATLAB Implementation
 
 ```matlab
@@ -58,14 +58,14 @@ Both values agree with the outputs given in Part 2 of LastHW_F26.pdf
 
 
 
-2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
+2.Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
 <figure style="text-align: center;">
   <img src="{{ '/assets/images/max_stress_torque_wrench.png' | relative_url }}"
        alt="FEM Baseline Max Normal Stress (ksi)"
-       style="width: 70%; border-radius: 5px;">
+       style="width: 150%; border-radius: 5px;">
   <figcaption>
-    Figure 1: FEM Baseline Max Normal Stress (ksi).
+    Figure 1: FEM Baseline Max Normal Stress (psi).
   </figcaption>
 </figure>
 
@@ -75,7 +75,7 @@ Maximum Normal Stress (anywhere) was 96156 psi
 <figure style="text-align: center;">
   <img src="{{ '/assets/images/baseline_deformation_torque_wrench.png' | relative_url }}"
        alt="FEM Baseline Deformation (inches)"
-       style="width: 70%; border-radius: 5px;">
+       style="width: 150%; border-radius: 5px;">
   <figcaption>
     Figure 2: FEM Baseline Deformation (inches).
   </figcaption>
