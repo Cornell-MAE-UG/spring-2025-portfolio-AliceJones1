@@ -152,8 +152,18 @@ The maximum displacement of the FEM model and the calculations I did by hand wer
   </figcaption>
 </figure>
 
-1. Image(s) of CAD model. Must show all key dimensions.
-2. Describe material used and its relevant mechanical properties.
+
+##### 5.1.1.2 Material Used and Properties
+In my new deisgn I used Low alloy Steel, AISI 4340, Quenched and Tempered. Material properties were taken from Granta Edupack, with the "worse" bound taken from the given range (see below).
+
+| Material Property | Value |
+|:----------|-----------:|
+| Young's Modulus | 30.5Mpsi |
+| Poison's Ratio | 0.32 |
+| Yield Strength | 217 ksi |
+| Fracture Toughness | 71.9 ksi sqrt(in) |
+
+
 3. Diagram communicating how loads and boundary conditions were applied to your FEM
 model.
 4. Contour plot of maximum normal stress from FEM
