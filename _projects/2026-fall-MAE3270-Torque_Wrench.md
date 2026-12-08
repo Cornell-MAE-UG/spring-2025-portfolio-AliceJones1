@@ -154,18 +154,28 @@ The maximum displacement of the FEM model and the calculations I did by hand wer
 
 
 ##### 5.1.1.2 Material Used and Properties
-In my new deisgn I used Low alloy Steel, AISI 4340, Quenched and Tempered. Material properties were taken from Granta Edupack, with the "worse" bound taken from the given range (see below).
+In my new design I used Low alloy Steel, AISI 4340, Quenched and Tempered. Material properties were taken from Granta Edupack, with the "worse" bound taken from the given range (see below).
 
 | Material Property | Value |
 |:----------|-----------:|
-| Young's Modulus | 30.5Mpsi |
+| Young's Modulus | 30.5 Mpsi |
 | Poison's Ratio | 0.32 |
 | Yield Strength | 217 ksi |
 | Fracture Toughness | 71.9 ksi sqrt(in) |
+| Fatigue Strength (10^5 cycles) | 71.9 ksi sqrt(in) |
 
 
-3. Diagram communicating how loads and boundary conditions were applied to your FEM
-model.
+##### 5.1.1.3 FEM Setup
+<figure style="text-align: center; margin: 25px 0;">
+  <img src="{{ '/assets/images/ansys-set-up.png' | relative_url }}"
+       alt="New Design ANSYS Setup"
+       style="width: 100%; border-radius: 5px;">
+  <figcaption style="font-size: 0.9em; color: #777; margin-top: 8px;">
+    Figure 4: New Design ANSYS Setup.
+  </figcaption>
+</figure>
+To set up my FEM analsysis, I created a displacement for the outer faces of the top section of the driver and set those equal to 0 in. And then I created a force acting on the face at the end of the wrench handle (18 inches from the centre of the driver). To calculate the force required to act at that point, I divided the required torque 600 in-lbf by the effective lever arm (18 inches).
+
 4. Contour plot of maximum normal stress from FEM
 5. Summarize results from FEM calculation showing maximum normal stress (anywhere)
 and load point deflection
