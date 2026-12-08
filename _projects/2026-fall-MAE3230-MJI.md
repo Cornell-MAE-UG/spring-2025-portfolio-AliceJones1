@@ -7,9 +7,8 @@ image: /assets/images/cam-phaser.jpeg
 ---
 
 
+### Cam Phaser Dissection   
 
-<br>Cam Phaser Dissection<br>
-<br>
 For our 3230 Fluid Mechanical Disection project we took apart an intake and exhaust Cam Phaser. A Cam Phaser is a fluid mechanical device that adjusts the position or the phase of the camshaft in relation to the crankshaft, altering the valve timing at different RPMs. For this project I worked with Keira He, Jackie Antelo, Ilana Yousef and Aven Li. We all met together to dissassemble the intake and exhaust valve, take measurements and do calculations. Each of us then reccorded a section of our FMD video.
 
 
