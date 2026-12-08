@@ -176,7 +176,26 @@ In my new design I used Low alloy Steel, AISI 4340, Quenched and Tempered. Mater
 </figure>
 To set up my FEM analsysis, I created a displacement for the outer faces of the top section of the driver and set those equal to 0 in. And then I created a force acting on the face at the end of the wrench handle (18 inches from the centre of the driver). To calculate the force required to act at that point, I divided the required torque 600 in-lbf by the effective lever arm (18 inches).
 
-4. Contour plot of maximum normal stress from FEM
+##### 5.1.1.3 Contour Plot of Maximum Normal Stress From FEM
+<figure style="text-align: center; margin: 25px 0;">
+  <img src="{{ '/assets/images/my-design-fem-max-normal-stress.png' | relative_url }}"
+       alt="Contour Plot of Maximum Normal Stress from FEM"
+       style="width: 100%; border-radius: 5px;">
+  <figcaption style="font-size: 0.9em; color: #777; margin-top: 8px;">
+    Figure 5: Contour Plot of Maximum Normal Stress from FEM.
+  </figcaption>
+</figure>
+
+<figure style="text-align: center; margin: 25px 0;">
+  <img src="{{ '/assets/images/my-design-fem-max-normal-stress-2.png' | relative_url }}"
+       alt="Close Up Contour Plot of Maximum Normal Stress from FEM"
+       style="width: 100%; border-radius: 5px;">
+  <figcaption style="font-size: 0.9em; color: #777; margin-top: 8px;">
+    Figure 6: Close Up Contour Plot of Maximum Normal Stress from FEM.
+  </figcaption>
+</figure>
+
+
 5. Summarize results from FEM calculation showing maximum normal stress (anywhere)
 and load point deflection
 6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion
