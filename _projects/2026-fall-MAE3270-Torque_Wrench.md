@@ -3,6 +3,7 @@ layout: project
 title: Torque Wrench Design & Optimisation
 description: Design and structural optimisation of a non-ratcheting, 3/8-inch drive horizontally indicating torque wrench rated for 600 in-lbf.
 technologies: Fusion 360, ANSYS, MATLAB, Granta EduPack
+image: /assets/images/my-design-fem-max-normal-stress-2.png
 ---
 ---
 
