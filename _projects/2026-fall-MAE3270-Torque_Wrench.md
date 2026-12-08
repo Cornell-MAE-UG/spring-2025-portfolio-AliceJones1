@@ -7,81 +7,172 @@ image:
 ---
 
 ### 5.1 The Baseline Design
-5.1.1 Results
-1.Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point.
-MATLAB Implementation
+
+
+#### 5.1.1 Analytical Results
+
+
+The baseline torque wrench design was evaluated analytically using beam bending theory to determine the maximum normal stress and deflection at the load application point.
+
+
+##### MATLAB Implementation
+
+
+A MATLAB script was developed to calculate the structural performance, factors of safety, weight and material cost of the baseline design.
+
+
+<details markdown="1">
+<summary><strong>View MATLAB Source Code</strong></summary>
+
 
 ```matlab
-    name = 'M42 Steel';
-    M = 600;
-    L = 16;
-    h = 0.45;
-    b = 0.5;
-    a = 0.04;
-    Fracture_Factor = 1.12;
-    E = 32E6;    
-    nu = 0.29;      
-    su = 370E3;          
-    KIC = 15.9E3;             
-    sfatigue = 150E3;        
-    rho = 0.29;            
-    cost = 6;               
-    recyclable = 'yes';
-    fresh_water_resistance = 'acceptable';
-    machinability = 'average';
-    F = M/L;
-    I = b*h^3/12;
-    load_point_deflection = F*L^3/(3*E*I)
-    max_normal_stress = M*(h/2)/I
-    safety_factor_strength=su/max_normal_stress
-    KI = Fracture_Factor * max_normal_stress *sqrt(pi*a)
-    safety_factor_crack_growth= KIC/KI
-    T_max = M
-    T_min = M*-1
-    sigma_max = max_normal_stress
-    sigma_min = -1*max_normal_stress
-    mean_stress = 0.5*(sigma_min+sigma_max)
-    aternating_stress = 0.5*(sigma_max-sigma_min)
-    safety_factor_fatigue = sfatigue/aternating_stress
-    weight = rho * b*h*L
-    material_cost = cost*weight
+%% Baseline Design - Torque Wrench
+
+
+%% Material Selection
+name = 'M42 Steel';
+
+
+%% Design Parameters
+M = 600;                    % Applied moment (in-lbf)
+L = 16;                     % Handle length (in)
+h = 0.45;                   % Handle height (in)
+b = 0.5;                    % Handle thickness (in)
+a = 0.04;                   % Crack length (in)
+Fracture_Factor = 1.12;
+
+
+%% Material Properties
+E = 32E6;                   % Young's modulus (psi)
+nu = 0.29;                  % Poisson's ratio
+su = 370E3;                 % Ultimate tensile strength (psi)
+KIC = 15.9E3;               % Fracture toughness (psi*sqrt(in))
+sfatigue = 150E3;            % Fatigue strength (psi)
+rho = 0.29;                 % Density (lb/in^3)
+cost = 6;                   % Material cost ($/lb)
+
+
+recyclable = 'yes';
+fresh_water_resistance = 'acceptable';
+machinability = 'average';
+
+
+%% Analytical Stress and Deflection
+F = M/L;
+I = b*h^3/12;
+
+
+load_point_deflection = F*L^3/(3*E*I)
+max_normal_stress = M*(h/2)/I
+
+
+%% Strength Analysis
+safety_factor_strength = su/max_normal_stress
+
+
+%% Fracture Mechanics
+KI = Fracture_Factor*max_normal_stress*sqrt(pi*a);
+safety_factor_crack_growth = KIC/KI
+
+
+%% Fatigue Analysis
+T_max = M;
+T_min = -M;
+
+
+sigma_max = max_normal_stress;
+sigma_min = -max_normal_stress;
+
+
+mean_stress = 0.5*(sigma_min + sigma_max);
+alternating_stress = 0.5*(sigma_max - sigma_min);
+
+
+safety_factor_fatigue = sfatigue/alternating_stress
+
+
+%% Weight and Cost
+weight = rho*b*h*L
+material_cost = cost*weight
 ```
 
-```text
-    Load_point_deflection = 0.4214
-    Max_normal_stress = 3.55556e4
-```
 
-Deflection of the load point = 0.4214 inches  
-Maximum normal stress = 3556 psi = 35.56 ksi  
-Both values agree with the outputs given in Part 2 of LastHW_F26.pdf
+</details>
 
 
+##### Analytical Results
 
-2.Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
-<figure style="text-align: center;">
+| Parameter | Calculated Value |
+|:----------|-----------------:|
+| Load point deflection | 0.4214 in |
+| Maximum normal stress | 35.56 ksi |
+
+
+Both values agree with the outputs provided in Part 2 of `LastHW_F26.pdf`.
+
+
+---
+
+
+#### 5.1.2 Finite Element Analysis
+
+
+Finite element analysis (FEA) was performed on the baseline design to evaluate the stress distribution and deformation of the torque wrench.
+
+
+##### Maximum Normal Stress
+
+
+<figure style="text-align: center; margin: 25px 0;">
   <img src="{{ '/assets/images/max_stress_torque_wrench.png' | relative_url }}"
-       alt="FEM Baseline Max Normal Stress (ksi)"
-       style="width: 150%; border-radius: 5px;">
-  <figcaption>
-    Figure 1: FEM Baseline Max Normal Stress (psi).
+       alt="Baseline FEM normal stress distribution"
+       style="width: 100%; border-radius: 5px;">
+  <figcaption style="font-size: 0.9em; color: #777; margin-top: 8px;">
+    Figure 1: Normal stress distribution of the baseline design (psi).
   </figcaption>
 </figure>
 
-Maximum Normal Stress (anywhere) was 96156 psi
+
+The maximum normal stress obtained from the finite element model was **96.156 ksi**.
 
 
-<figure style="text-align: center;">
+##### Total Deformation
+
+
+<figure style="text-align: center; margin: 25px 0;">
   <img src="{{ '/assets/images/baseline_deformation_torque_wrench.png' | relative_url }}"
-       alt="FEM Baseline Deformation (inches)"
-       style="width: 150%; border-radius: 5px;">
-  <figcaption>
-    Figure 2: FEM Baseline Deformation (inches).
+       alt="Baseline FEM total deformation"
+       style="width: 100%; border-radius: 5px;">
+  <figcaption style="font-size: 0.9em; color: #777; margin-top: 8px;">
+    Figure 2: Total deformation of the baseline design (in).
   </figcaption>
 </figure>
 
-Maximum Deformation (anywhere) was 0.4667 inches.
+
+The maximum deformation obtained from the finite element model was **0.4667 in**.
+
+
+---
+
+
+#### 5.1.3 Comparison of Analytical and FEM Results
+
+
+| Parameter | Analytical | FEM | Percentage Difference* |
+|:----------|-----------:|----:|-----------------------:|
+| Maximum normal stress | 35.56 ksi | 96.156 ksi | 170.4% |
+| Deflection | 0.4214 in | 0.4667 in | 10.75% |
+
+
+*Percentage difference relative to the analytical prediction.
+
+
+The finite element model predicts a significantly higher maximum normal stress than the analytical beam bending model. Potential contributors include local stress concentrations, geometric discontinuities and differences between the idealised analytical model and the finite element boundary conditions.
+
+
+The deformation predictions are in closer agreement, suggesting that the analytical beam model provides a reasonable first approximation of the global stiffness of the torque wrench, provided the displacements are evaluated at equivalent locations and in equivalent directions.
+
 
 ## 5.1.2 Questions
 1. How do the FEM and hand calculated maximum normal stresses compare? If they
