@@ -79,7 +79,7 @@ Both values agree with the outputs provided in Part 2 of `LastHW_F26.pdf`.
 ---
 
 
-#### 5.1.2 Finite Element Analysis
+#### Finite Element Analysis
 
 
 Finite element analysis (FEA) was performed using ANSYS on the baseline design to evaluate the maximum normal stress and the deformation of the torque wrench.
@@ -120,7 +120,7 @@ The maximum deformation obtained from the finite element model was **0.4667 in**
 ---
 
 
-#### 5.1.3 Comparison of Analytical and FEM Results
+#### 5.1.2 Comparison of Analytical and FEM Results
 
 
 | Parameter | Analytical | FEM | Percentage Difference* |
@@ -138,10 +138,15 @@ The finite element model predicts a significantly higher maximum normal stress t
 The deformation predictions are in closer agreement, suggesting that the analytical beam model provides a reasonable first approximation of the global stiffness of the torque wrench, provided the displacements are evaluated at equivalent locations and in equivalent directions.
 
 
-## 5.1.2 Questions
+##### 5.1.2.1
 1. How do the FEM and hand calculated maximum normal stresses compare? If they
 differ significantly, why?
+The maximum normal stress of the FEM model is more than 2.5 times higher than the maximum normal stress I calculated by hand. In the FEM model stress concentrations appear near the base of the driver. This difference is due to the fact that the hand calculations ignores the geometry change at this point. If however we probe the stresses, along the path of the handle, I can see a stress value that is much closer to our hand calculations (approximately 35 ksi)
+
+##### 5.1.2.2
 2. How do the FEM and hand calculated displacements compare? If they differ, why?
+The maximum displacement of the FEM model and the calculations I did by hand were more similar (0.4667 inches compared to 0.4214 inches) which is an increase of around 10.7%. 
+
 5.2 Your Design
 5.2.1 Results
 1. Image(s) of CAD model. Must show all key dimensions.
