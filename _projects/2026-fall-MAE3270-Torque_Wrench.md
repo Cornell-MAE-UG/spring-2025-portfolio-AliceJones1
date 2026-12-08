@@ -82,7 +82,7 @@ Both values agree with the outputs provided in Part 2 of `LastHW_F26.pdf`.
 #### 5.1.2 Finite Element Analysis
 
 
-Finite element analysis (FEA) was performed on the baseline design to evaluate the stress distribution and deformation of the torque wrench.
+Finite element analysis (FEA) was performed using ANSYS on the baseline design to evaluate the maximum normal stress and the deformation of the torque wrench.
 
 
 ##### Maximum Normal Stress

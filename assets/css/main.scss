@@ -8,3 +8,61 @@ $color_scheme: '{{ site.color_scheme }}';
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Merriweather:wght@400;700&display=swap');
 @import "custom";
 
+/* ==============================
+   Portfolio Table Styling
+   ============================== */
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 25px 0;
+    font-size: 0.95rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #ffffff;
+    color: #1e293b;
+}
+
+/* Table headers */
+thead th {
+    background-color: #f1f5f9;
+    color: #334155;
+    font-weight: 600;
+    padding: 14px 18px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+/* Table cells */
+tbody td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Alternating row colours */
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Highlight row when hovering */
+tbody tr:hover {
+    background-color: #eef2f7;
+}
+
+/* Remove bottom border on final row */
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Consistent numerical spacing */
+td {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Emphasise parameter names */
+tbody td:first-child {
+    font-weight: 500;
+}
+
+
