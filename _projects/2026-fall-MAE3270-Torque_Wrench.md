@@ -79,7 +79,7 @@ Both values agree with the outputs provided in Part 2 of `LastHW_F26.pdf`.
 ---
 
 
-##### 5.1.1.1 Finite Element Analysis
+##### 5.1.1.2 Finite Element Analysis
 
 
 Finite element analysis (FEA) was performed using ANSYS on the baseline design to evaluate the maximum normal stress and the deformation of the torque wrench.
@@ -138,8 +138,20 @@ The maximum normal stress of the FEM model is more than 2.5 times higher than th
 2. How do the FEM and hand calculated displacements compare? If they differ, why?
 The maximum displacement of the FEM model and the calculations I did by hand were more similar (0.4667 inches compared to 0.4214 inches) which is an increase of around 10.7%. 
 
-5.2 Your Design
-5.2.1 Results
+---
+
+### 5.1 My Design
+#### 5.1.1 Results
+##### 5.1.1.1 CAD Model
+<figure style="text-align: center; margin: 25px 0;">
+  <img src="{{ '/assets/images/cad-my-design.png' | relative_url }}"
+       alt="CAD of New Design"
+       style="width: 100%; border-radius: 5px;">
+  <figcaption style="font-size: 0.9em; color: #777; margin-top: 8px;">
+    Figure 3: CAD of New Design.
+  </figcaption>
+</figure>
+
 1. Image(s) of CAD model. Must show all key dimensions.
 2. Describe material used and its relevant mechanical properties.
 3. Diagram communicating how loads and boundary conditions were applied to your FEM
