@@ -85,7 +85,7 @@ Both values agree with the outputs provided in Part 2 of `LastHW_F26.pdf`.
 Finite element analysis (FEA) was performed using ANSYS on the baseline design to evaluate the maximum normal stress and the deformation of the torque wrench.
 
 
-##### Maximum Normal Stress
+##### 5.1.1.1 Maximum Normal Stress
 
 
 <figure style="text-align: center; margin: 25px 0;">
@@ -101,7 +101,7 @@ Finite element analysis (FEA) was performed using ANSYS on the baseline design t
 The maximum normal stress obtained from the finite element model was **96.156 ksi**.
 
 
-##### Total Deformation
+##### 5.1.1.2 Total Deformation
 
 
 <figure style="text-align: center; margin: 25px 0;">
@@ -114,7 +114,7 @@ The maximum normal stress obtained from the finite element model was **96.156 ks
 </figure>
 
 
-The maximum deformation obtained from the finite element model was **0.4667 in**.
+The total deformation obtained from the finite element model was **0.4667 in**.
 
 
 ---
@@ -127,15 +127,6 @@ The maximum deformation obtained from the finite element model was **0.4667 in**
 |:----------|-----------:|----:|-----------------------:|
 | Maximum normal stress | 35.56 ksi | 96.156 ksi | 170.4% |
 | Deflection | 0.4214 in | 0.4667 in | 10.75% |
-
-
-*Percentage difference relative to the analytical prediction.
-
-
-The finite element model predicts a significantly higher maximum normal stress than the analytical beam bending model. Potential contributors include local stress concentrations, geometric discontinuities and differences between the idealised analytical model and the finite element boundary conditions.
-
-
-The deformation predictions are in closer agreement, suggesting that the analytical beam model provides a reasonable first approximation of the global stiffness of the torque wrench, provided the displacements are evaluated at equivalent locations and in equivalent directions.
 
 
 ##### 5.1.2.1
