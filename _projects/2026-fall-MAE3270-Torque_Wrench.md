@@ -5,6 +5,8 @@ description: Design and structural optimisation of a non-ratcheting, 3/8-inch dr
 technologies: Fusion 360, ANSYS, MATLAB, Granta EduPack
 ---
 ---
+
+
 ### 5.1 The Baseline Design
 
 
