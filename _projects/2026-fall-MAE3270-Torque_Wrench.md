@@ -59,6 +59,14 @@ Both values agree with the outputs given in Part 2 of LastHW_F26.pdf
 
 
 2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
+<figure style="text-align: center;">
+  <img src="{{ '/assets/images/baseline_deformation_torque_wrench.png' | relative_url }}"
+       alt="FEM Baseline Deformation (inches)"
+       style="width: 70%; border-radius: 5px;">
+  <figcaption>
+    Figure 1: Hydraulic cam phaser.
+  </figcaption>
+</figure>
 
 
 
