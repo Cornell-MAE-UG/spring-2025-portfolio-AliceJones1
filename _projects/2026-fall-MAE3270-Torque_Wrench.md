@@ -253,8 +253,5 @@ You would need to know the where this design was going to be manufactured, how f
 Talking directly to users of the torque wrench to better understand requirements of the tool. I would also talk to the machinists to get a better estimate of tolerancing on a part like this, what dimensions do they think are important and not so important to be high tolerances. I'd also try and prototype one of these myself to try and understand the shortcomings and the positives of my design, especially from a user ergonomics perspective. i.e. how easy is it to use, is it comfortable?
 
 ##### 5.2.2.3 Importance of Lifelong Learning
-4. As you consider the above questions, why do you think that lifelong learning is es-
-sential for engineers? How do you envision yourself approaching continuous learning
-throughout your career?
 I think that lifelong learning is definitely very important especially as an engineer. The world is moving so fast at the moment and what seemed like feats of engineering a few years ago are now very common practice. I think if you don't commit to continuous learning as an engineer you will quickly fall behind and not be able to provide the best possible solutions to the problems the world faces. I personally hope to keep learning throughout my career, by talking to industry professionals, keeping up to date with new and emerging tech and just by continuing to be curious about the things I see around me. 
 
