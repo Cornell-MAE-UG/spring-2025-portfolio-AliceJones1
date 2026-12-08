@@ -137,9 +137,9 @@ The maximum displacement of the FEM model and the calculations I did by hand wer
 
 ---
 
-### 5.1 My Design
-#### 5.1.1 Results
-##### 5.1.1.1 CAD Model
+### 5.2 My Design
+#### 5.2.1 Results
+##### 5.2.1.1 CAD Model
 <figure style="text-align: center; margin: 25px 0;">
   <img src="{{ '/assets/images/cad-my-design.png' | relative_url }}"
        alt="CAD of New Design"
@@ -150,7 +150,7 @@ The maximum displacement of the FEM model and the calculations I did by hand wer
 </figure>
 
 
-##### 5.1.1.2 Material Used and Properties
+##### 5.2.1.2 Material Used and Properties
 In my new design I used Low alloy Steel, AISI 4340, Quenched and Tempered. Material properties were taken from Granta Edupack, with the "worse" bound taken from the given range (see below).
 
 | Material Property | Value |
@@ -162,7 +162,7 @@ In my new design I used Low alloy Steel, AISI 4340, Quenched and Tempered. Mater
 | Fatigue Strength (10^5 cycles) | 71.9 ksi sqrt(in) |
 
 
-##### 5.1.1.3 FEM Setup
+##### 5.2.1.3 FEM Setup
 <figure style="text-align: center; margin: 25px 0;">
   <img src="{{ '/assets/images/ansys-set-up.png' | relative_url }}"
        alt="New Design ANSYS Setup"
@@ -173,7 +173,7 @@ In my new design I used Low alloy Steel, AISI 4340, Quenched and Tempered. Mater
 </figure>
 To set up my FEM analsysis, I created a displacement for the outer faces of the top section of the driver and set those equal to 0 in. And then I created a force acting on the face at the end of the wrench handle (18 inches from the centre of the driver). To calculate the force required to act at that point, I divided the required torque 600 in-lbf by the effective lever arm (18 inches).
 
-##### 5.1.1.4 Contour Plot of Maximum Normal Stress From FEM
+##### 5.2.1.4 Contour Plot of Maximum Normal Stress From FEM
 <figure style="text-align: center; margin: 25px 0;">
   <img src="{{ '/assets/images/my-design-fem-max-normal-stress.png' | relative_url }}"
        alt="Contour Plot of Maximum Normal Stress from FEM"
@@ -193,7 +193,7 @@ To set up my FEM analsysis, I created a displacement for the outer faces of the 
 </figure>
 
 
-##### 5.1.1.5 Summary of FEM Calculations
+##### 5.2.1.5 Summary of FEM Calculations
 
 ###### Maximum Normal Stress
 
@@ -226,7 +226,7 @@ The maximum normal stress obtained from the finite element model was **80.258 ks
 
 The total deflection obtained from the finite element model was **1.0858 in**.
 
-##### 5.1.1.6 Weight, Cost, Recyclability, Machinability and Corrosion resistance
+##### 5.2.1.6 Weight, Cost, Recyclability, Machinability and Corrosion resistance
 
 Taking the volume of my torque wrench from CAD: 2.258 in^3...
 
@@ -241,17 +241,20 @@ Taking the volume of my torque wrench from CAD: 2.258 in^3...
 As suggested by Professor Zehnder, instead of being too cncerned about stress corrosion cracking, I looked at durability against freshwater which was acceptable for this material. This is due to the fact that stress corrosion cracking may be more of an issue under sustained loading which you would not have in a tool.
 
 
-5
-5.2.2 Reflection
-This design would clearly be just a first step. A lot of other factors would come into the
-process and a lot to know. Address the questions below with a few lines for each question.
-1. What other environmental, economic, safety or aesthetic factors would you consider in
-a design that you were going to manufacture and sell?
-2. What additional information, knowledge and skills would you need to acquire to fully
-design, cost and manufacture such a torque wrench?
-3. Beyond Google searching and AI queries, and if your job depended on it, how would
-you go about acquiring the requisite knowledge and skills and where might you find
-needed information?
+#### 5.2.2 Reflection
+
+##### 5.2.2.1 Other Factors in a Design
+In this design so far, when talking about the cost, we were only thinking of the cost of the material, when in reality we would have manufacturing costs, labour cost, cost of tools and machinery. For aesthetic and safety considerations we would have to consider surface finish, the shape of the handle so there were no sharp edges and that the handle is comfortable to grip onto.
+
+##### 5.2.2.2 Other Factors in a Design
+You would need to know the where this design was going to be manufactured, how far away, what's the lead time, how much would shipping cost? You would also need to be aware of your tolerancing, try to balance not making your machinists life a misery but your part must still meet requirements. You would also need to know things like what the torque wrench is being used for and how is it being used. For example if it is needed to access fastners in tight spaces you might have to resize the end of your torque wrench.
+
+##### 5.2.2.3 Aquiring Knowledge without the Internet or AI
+Talking directly to users of the torque wrench to better understand requirements of the tool. I would also talk to the machinists to get a better estimate of tolerancing on a part like this, what dimensions do they think are important and not so important to be high tolerances. I'd also try and prototype one of these myself to try and understand the shortcomings and the positives of my design, especially from a user ergonomics perspective. i.e. how easy is it to use, is it comfortable?
+
+##### 5.2.2.3 Importance of Lifelong Learning
 4. As you consider the above questions, why do you think that lifelong learning is es-
 sential for engineers? How do you envision yourself approaching continuous learning
 throughout your career?
+I think that lifelong learning is definitely very important especially as an engineer. The world is moving so fast at the moment and what seemed like feats of engineering a few years ago are now very common practice. I think if you don't commit to continuous learning as an engineer you will quickly fall behind and not be able to provide the best possible solutions to the problems the world faces. I personally hope to keep learning throughout my career, by talking to industry professionals, keeping up to date with new and emerging tech and just by continuing to be curious about the things I see around me. 
+
