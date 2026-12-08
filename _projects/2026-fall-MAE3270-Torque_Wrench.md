@@ -61,7 +61,7 @@ A MATLAB script was developed to calculate the structural performance, factors o
 ```
 
 
-</details>
+</details>  
 
 
 ##### Analytical Results
